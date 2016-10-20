@@ -71,7 +71,7 @@ https://github.com/arthurifes/SLDE/blob/master/telaInicial.jpg
 
 https://github.com/arthurifes/SLDE/blob/master/Equipes.jpg
 
-## Diagrama UML
+## 5. Diagrama UML
 
 https://github.com/arthurifes/SLDE/blob/master/Diagrama%20SLDE.png
 
