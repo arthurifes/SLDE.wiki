@@ -61,19 +61,19 @@ Segunda Entrega: Poder filtrar e mostrar melhores jogadores por scouts e mostrar
 
 ### Tela Login
 
-https://github.com/arthurifes/SLDE/blob/master/telaLogin.jpg
+![](https://github.com/arthurifes/SLDE/blob/master/telaLogin.jpg)
 
 ### Tela Inicial
 
-https://github.com/arthurifes/SLDE/blob/master/telaInicial.jpg
+![](https://github.com/arthurifes/SLDE/blob/master/telaInicial.jpg)
 
 ### Tela Lista Equipe
 
-https://github.com/arthurifes/SLDE/blob/master/Equipes.jpg
+![](https://github.com/arthurifes/SLDE/blob/master/Equipes.jpg)
 
 ## 5. Diagrama UML
 
-https://github.com/arthurifes/SLDE/blob/master/Diagrama%20SLDE.png
+![](https://github.com/arthurifes/SLDE/blob/master/Diagrama%20SLDE.png)
 
 
 
